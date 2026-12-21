@@ -1,0 +1,15 @@
+node_modules/
+dist/
+elm-stuff/
+public/elm.js
+public/LICENSE.txt
+public/CREDITS.md
+public/wasm/
+public/occt.wasm
+.DS_Store
+/result
+/result-*
+.direnv/
+.env
+.env.*
+npm-debug.log*
